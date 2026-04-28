@@ -1,0 +1,9 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+pydantic>=2.9,<3.0
+mss>=10.0,<11.0
+Pillow>=11.0,<12.0
+pyautogui>=0.9.54,<1.0
+pywinauto>=0.6.9,<1.0
+psutil>=6.1,<7.0
+pywin32>=308

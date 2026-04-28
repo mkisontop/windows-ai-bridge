@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets — never commit
+**/token.txt
+**/*.token
+**/inventory/*.csv
+!**/inventory/example.csv
+**/inventory/results.json
+**/.env
+**/.env.local
+
+# Logs
+**/logs/
+*.log

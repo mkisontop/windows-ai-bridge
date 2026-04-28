@@ -1,0 +1,6 @@
+host,username,password
+192.0.2.10,Administrator,changeme
+192.0.2.11,admin,changeme
+# blank lines and comments OK
+
+192.0.2.12,Administrator,changeme
